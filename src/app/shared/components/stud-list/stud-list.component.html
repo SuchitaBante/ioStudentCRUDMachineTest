@@ -1,0 +1,27 @@
+
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Sr no</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Course</th>
+                <th>City</th>
+                <th>Edit</th>
+                <th>Remove</th>
+            </tr>
+
+        </thead>
+        <tbody>
+            <tr *ngFor="let student of getAllStudent let i = index">
+                <td>{{i+1}}</td>
+                <td>{{student.name}}</td>
+                <td>{{student.age}}</td>
+                <td>{{student.course}}</td>
+                <td>{{student.city}}</td>
+                <td><button class="btn btn-sm btn-primary" (click)="onEditStudent(student)">Edit</button></td>
+                <td><button class="btn btn-sm btn-danger" (click)="onRemoveStudent(student.id)">Remove</button></td>
+                
+            </tr>
+        </tbody>
+    </table>
