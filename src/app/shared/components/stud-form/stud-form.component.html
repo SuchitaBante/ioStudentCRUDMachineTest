@@ -1,7 +1,6 @@
-<h3>Student CRUD</h3>
-<div class="card">
-
-    <div class="card-body">
+<h2>IO Student CRUD One</h2>
+<div class="card mt-3">
+<div class="card-body ">
 
         <div class="form-group">
             <label for="stuName">Student Name</label>
@@ -19,10 +18,10 @@
             <label for="stuCity">Student City</label>
             <input type="text" #stuCity class="form-control">
         </div>
+        <button *ngIf="!isInEditMode"  class="btn btn-outline-danger btn-block" (click)="onAddStudent()">Add Stuents</button>
+         <button  *ngIf="isInEditMode" class="btn btn-outline-warning btn-block" (click)="onUpdateStudent()">Update Stuents</button>
 
-        <button *ngIf="!isInEditMode" class="btn btn-block btn-primary" (click)="onAddStudent()">Add Student</button>
-        <button *ngIf="isInEditMode" class="btn btn-block btn-warning" (click)="onUpdateStudent()">Update
-            Student</button>
+        
 
     </div>
 </div>
